@@ -898,6 +898,22 @@ Not ingested: the 4 Selfridges physical locations. Not implemented: adding
 Selfridges to the frontend national retailer list (flagged as a follow-up
 task, not forgotten).
 
+### Update: added to the national retailer action list (13 Dec 2026)
+
+The missing piece above — a verified Selfridges contact route — was
+supplied by the campaign owner: Selfridges publishes
+`customerservices@selfridges.com` as its customer service address.
+
+Added "Selfridges" to the national retailer chooser in `index.html` /
+`redesign/index.html` (`tmpl-retailer-selfridges`), using the same
+approved template body already used for every other national-retailer
+entry, addressed to `customerservices@selfridges.com`. This is the
+chain-level campaign-target placement only, per the "Selfridges — the
+distinction this section exists to prevent from being lost" decision
+above — it does not touch `verified_branch`/the physical-store finder.
+The 4 Selfridges/David Clulow concessions remain held, not ingested,
+unchanged by this.
+
 ## Boots Opticians — national retailer target: YES (confirmed); physical stores: RESOLVED, 204 candidate branches, QA complete, awaiting real geocoding + final approval (17 Aug 2026, closed as a research task)
 
 Same three-question standard applied as every other retailer:

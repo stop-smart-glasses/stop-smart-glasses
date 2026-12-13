@@ -102,6 +102,19 @@ mark.highlight{background:var(--yellow);color:var(--ink);padding:0 .12em;box-dec
 .about-rights strong{font-family:var(--serif);font-weight:700;}
 .about-cta{display:inline-block;background:var(--yellow);color:var(--ink);font-size:14px;font-weight:700;padding:10px 18px;text-decoration:none;margin:8px 0 20px;}
 .about-cta:hover{background:#ffe544;}
+.campaign-so-far{background:var(--cream-shade);padding:36px 40px 42px;margin-top:56px;}
+.campaign-so-far h2{padding-bottom:18px;border-bottom:1px solid var(--line);}
+.campaign-so-far h3{font-family:var(--serif);font-weight:700;font-size:19px;margin:0 0 14px;}
+.campaign-so-far__stat-row{display:flex;align-items:baseline;gap:10px;margin:0 0 2px;}
+.campaign-so-far__stat{font-family:var(--serif);font-weight:700;color:var(--violet);font-size:clamp(34px,5vw,48px);line-height:1;margin:0;}
+.campaign-so-far__stat-label{font-size:16px;font-weight:700;color:var(--ink);}
+.campaign-so-far__meta{color:var(--muted);font-size:13.5px;margin:0 0 16px;}
+.campaign-so-far p{font-size:15px;line-height:1.6;max-width:64ch;margin:0 0 14px;}
+.campaign-so-far a{color:var(--violet);font-weight:700;}
+.campaign-so-far hr{border:0;border-top:1px solid var(--line);margin:28px 0;}
+@media (max-width:600px){
+  .campaign-so-far{padding:28px 24px 34px;}
+}
 
 @media (max-width:700px){
   .about-hero h1{max-width:none;}
@@ -139,7 +152,7 @@ nav.footer__links[aria-label="Footer"] a{font-weight:700;}
       <li><a href="/global-action/">Global action</a></li>
     </ul>
     <div class="site-nav__actions">
-      <a class="site-nav__cta" href="https://petition.parliament.uk/petitions/769206" target="_blank" rel="noopener">Sign the petition</a>
+      <a class="site-nav__cta" href="/#national-action">Write to retailers</a>
       <button type="button" class="site-nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMobileMenu" aria-label="Open menu">
         <span></span><span></span><span></span>
       </button>
@@ -225,7 +238,7 @@ nav.footer__links[aria-label="Footer"] a{font-weight:700;}
     <h2>Turn concern into&nbsp;action</h2>
     <p>The database shows where they're sold. The campaign gives people the tools to&nbsp;act.</p>
     <p>Stop Smart Glasses also supports the UK Parliament petition created by Guy Holder, calling for an immediate ban on the sale and promotion of smart glasses with recording capability.</p>
-    <a class="about-cta" href="https://petition.parliament.uk/petitions/769206" target="_blank" rel="noopener">Sign the petition →</a>
+    <a class="about-cta" href="/#national-action">Write to retailers →</a>
     <p>Local action. National pressure. Political change.</p>
     <p>Find where they're sold. Ask them to&nbsp;stop.</p>
   </section>
@@ -237,6 +250,21 @@ nav.footer__links[aria-label="Footer"] a{font-weight:700;}
     <p>Your face. Your image. Your identity. Your rights.</p>
     <p>The technology should adapt to people — people should not be forced to adapt to&nbsp;surveillance.</p>
     <a class="about-cta" href="/global-action/">Create your local site →</a>
+  </section>
+
+  <section class="about-section campaign-so-far" id="campaign-so-far">
+    <h2>Our campaign so far</h2>
+    <h3>The parliamentary petition</h3>
+    <p class="campaign-so-far__stat-row"><span class="campaign-so-far__stat">11,156</span><span class="campaign-so-far__stat-label">signatures</span></p>
+    <p class="campaign-so-far__meta">1st June to 9th December 2026</p>
+    <p>Our petition called for an immediate ban on the sale and promotion of smart glasses with recording capabilities.</p>
+    <p><a href="https://petition.parliament.uk/petitions/769206" target="_blank" rel="noopener">Read the petition and Government response ↗</a></p>
+    <hr>
+    <h3>Our response to the Government</h3>
+    <p>The Government's response is disappointing and totally inadequate. We find it rather hypocritical that just a week later, Parliament announced a smart glasses ban across its Westminster estate.</p>
+    <p>We do not consent to the normalisation of these intrusive, liberty-threatening devices, which have already been linked to documented cases of harm.</p>
+    <p>The public deserves the same protection for its privacy and safety as the MPs inside Westminster.</p>
+    <p><a href="https://lnkd.in/p/eH7waZNi" target="_blank" rel="noopener">Read Guy Holder's response on LinkedIn ↗</a></p>
   </section>
 
   <section class="about-section">
